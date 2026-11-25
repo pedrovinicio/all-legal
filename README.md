@@ -19,16 +19,21 @@ One folder per game, so a new game doesn't need its own legal repo.
 4. Use `https://pedrovinicio.github.io/all-legal/<game-slug>/...` in App Store Connect (Support URL, Privacy Policy URL)
    and in the AdMob consent message's privacy URL.
 
-## History
+## Old repos (to delete)
 
-`riot-racers/` was moved here from `pedrovinicio/riot-racers-legal` (Nov 2026). That repo stays online until every
-store listing and the AdMob consent message point here, since the Riot Racers 1.0/1.1 listings still use its URLs.
+Each game used to have its own legal repo. Their pages were moved here with history (Nov 2026), and every page in the
+old repos now just redirects to the matching page here, so store listings that still use the old URLs keep working.
 
-`gold-rush/` was moved here from `pedrovinicio/gold-rush-legal` (Nov 2026), with its history. **The upcoming Gold Rush
-release must use the `all-legal/gold-rush/` URLs above** for App Store Connect's Support URL and Privacy Policy URL and
-the AdMob consent message's privacy URL; keep `gold-rush-legal` online until then, after which it can be archived.
+Delete an old repo only after **both** of these are true for that game:
+- the live App Store version's Support URL and Privacy Policy URL point to `all-legal/<game>/` (App Store Connect →
+  App Information / version page), and
+- the AdMob consent message's privacy URL points to `all-legal/<game>/` (AdMob → Privacy & messaging), where the game uses AdMob.
 
-`carom-legends/` was moved here from `pedrovinicio/carom-legends-legal` (Nov 2026). The Carom Legends 1.0 listing still
-uses the old repo's URLs, so keep that repo online. **The next Carom Legends release (1.1) must switch App Store Connect's
-Support URL and Privacy Policy URL, and the AdMob consent message's privacy URL, to the `all-legal/carom-legends/` URLs
-above**; once 1.1 is live, the old repo can be archived.
+Older versions people still have installed keep the URLs from the current listing, not the binary, so once the listing is
+switched nothing else depends on the old repo. Wait a release or two to be safe, then delete it.
+
+| Old repo | Moves to | Switch the URLs in |
+|---|---|---|
+| `pedrovinicio/gold-rush-legal` | `gold-rush/` | the next Gold Rush release |
+| `pedrovinicio/riot-racers-legal` | `riot-racers/` | the next Riot Racers release (1.0/1.1 still use the old URLs) |
+| `pedrovinicio/carom-legends-legal` | `carom-legends/` | Carom Legends 1.1 (1.0 still uses the old URLs) |
